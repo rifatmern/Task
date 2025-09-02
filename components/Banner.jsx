@@ -3,6 +3,8 @@ import { FiSearch } from "react-icons/fi";
 import Image from "next/image";
 import bannerImg from "@/assets/bannar.jpg";
 import { Arsenal } from "next/font/google";
+import { WiTime8 } from "react-icons/wi";
+
 const arsenal = Arsenal({ subsets: ["latin"], weight: ["400", "700"] });
 const Banner = () => {
   return (
@@ -33,14 +35,16 @@ const Banner = () => {
             className="w-full md:w-auto h-[50px] border-b border-gray-300 focus:border-[#B51819] px-4 py-2 outline-none rounded-sm transition-all"
           />
           <input
-            type="date"
-            className="w-full md:w-[300px] h-[50px] border-b border-gray-300 focus:border-[#B51819] px-4 outline-none rounded-sm transition-all"
+            type="Date"
+            placeholder="Pick Up Date "
+            className="w-full md:w-[300px] h-[50px] border border-gray-300 focus:border-[#B51819] px-4 outline-none rounded-sm transition-all"
           />
           <select
-            className="w-full md:w-auto h-[50px] border-b border-gray-300 focus:border-[#B51819] px-4 outline-none rounded-sm transition-all"
-            defaultValue=""
+            className="w-full md:w-auto h-[50px] border border-gray-300 focus:border-[#B51819] px-4 outline-none rounded-sm transition-all"
+          
           >
-            <option value="" disabled>
+            <option value="" >
+              <WiTime8 />
               Pick Up Time
             </option>
             <option value="08:00">08:00 AM</option>
